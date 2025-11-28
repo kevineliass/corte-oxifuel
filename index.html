@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>Corte</title>
+		<link rel="stylesheet" href="./index.css">
+	</head>
+	<body>
+
+		<section class="main__header">
+			<h3 class="main__header__title">CORTE DE BOMBAS</h3>
+		</section>
+
+		<section class="machine__data__section section">
+			<div class="machine__data machine__data__one">
+				<h5 class="name__machine">Bomba 1</h5>
+				<div class="machine__data__numbers">
+					<div class="input__numbers">
+						<label>Inicio</label>
+						<input type="number" name="b1_start" id="b1_start">
+					</div>
+					<div class="input__numbers">
+						<label>Final</label>
+						<input type="number" name="b1_finish" id="b1_finish">
+					</div>
+				</div>
+			</div>
+
+			<div class="machine__data machine__data__two">
+				<h5 class="name__machine">Bomba 2</h5>
+				<div class="machine__data__numbers">
+					<div class="input__numbers">
+						<label>Inicio</label>
+						<input type="number" name="b2_start" id="b2_start">
+					</div>
+					<div class="input__numbers">
+						<label>Final</label>
+						<input type="number" name="b2_finish" id="b2_finish">
+					</div>
+				</div>
+			</div>
+		</section>
+
+
+		<section class="ingresos__section section__bg__green section">
+			<div class="data">
+				<label>Depositos</label>
+				<input type="number" name="depositos" id="depositos">
+			</div>
+			<div class="data">
+				<label>Billetes</label>
+				<input type="number" name="billetes" id="billetes">
+			</div>
+			<div class="data">
+				<label>Monedas</label>
+				<input type="number" name="monedas" id="monedas">
+			</div>
+			<div class="data">
+				<label>Terminales</label>
+				<input type="number" name="terminales" id="terminales">
+			</div>
+			<div class="data">
+				<label>Gastos</label>
+				<input type="number" name="gastos" id="gastos">
+			</div>
+		</section>
+
+		
+		<section class="interactive__section">
+			<div class="btn__calculate__total" id="btn_calculate_total">
+				<p>Generar corte</p>
+			</div>
+		</section>
+
+
+		<section class="sale__today__section section__bg__green section">
+			<div class="table__container">
+				<table border="0">
+					<thead>
+						<tr>
+							<td></td>
+							<td><p>Diferencia</p></td>
+							<td><p>Precio</p></td>
+							<td><p>Importe</p></td>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<td><p>BOMBA 1</p></td>
+							<td><p id="b1_dif">0.0</p></td>
+							<td><p id="b1_price">23.99</p></td>
+							<td><p id="b1_imp">0.0</p></td>
+						</tr>
+						<tr>
+							<td><p>BOMBA 2</p></td>
+							<td><p id="b2_dif">0.0</p></td>
+							<td><p id="b2_price">23.99</p></td>
+							<td><p id="b2_imp">0.0</p></td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+		</section>
+
+		<section class="results__section section">
+			<div class="total__container">
+				<p id="total_sale">Total de venta: Sin calcular</p>
+				<p id="total_income">Total de ingreso: Sin calcular</p>
+			</div>
+			<div class="difference__container">
+				<p id="total_difference"></p>
+			</div>
+		</section>
+		
+		<script src="index.js"></script>
+	</body>
+</html>

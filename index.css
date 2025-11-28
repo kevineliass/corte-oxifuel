@@ -1,0 +1,174 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap');
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+  font-family: "Quicksand", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+body {
+	width: 100vw;
+}
+
+.main__header {
+	background: #2E7D32;
+	padding: 30px 15px;
+}
+
+.main__header__title {
+	color: #C8E6C9;
+	font-size: 28px;
+}
+
+.section__bg__green {
+	background: #C8E6C9;
+}
+
+.section {
+		padding: 30px 15px
+}
+
+/* SECTION MAQUINAS */
+
+.machine__data .name__machine {
+	font-size: 24px;
+	padding: 5px 0px;
+}
+
+.machine__data .machine__data__numbers {
+	padding: 10px 5px;
+}
+
+.input__numbers {
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+}
+
+.input__numbers label {
+	font-size: 20px;
+	padding: 10px 0px;
+}
+
+.input__numbers input {
+	padding: 8px;
+	border: 1px solid #ccc;
+	border-radius: 6px;
+	font-size: 20px;
+	letter-spacing: 3px;
+	transition: all 0.3s ease;
+	outline: none;
+}
+
+/* INGRESOS SECTION */
+
+.ingresos__section .data {
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+}
+
+.ingresos__section .data label {
+		font-size: 20px;
+		padding: 10px 0px;
+}
+
+.ingresos__section .data input {
+	padding: 8px;
+	border: 1px solid #ccc;
+	border-radius: 6px;
+	font-size: 20px;
+	letter-spacing: 2px;
+	transition: all 0.3s ease;
+	outline: none;
+
+}
+
+/* MENU DE OPCIONES */
+
+.interactive__section {
+	padding: 30px 15px;
+	display: flex;
+	flex-direction: row;
+	justify-content: center;
+	align-items: center;
+}
+
+.interactive__section .btn__calculate__total {
+	background: #C8E6C9;
+	padding: 10px;
+	border-radius: 30px;
+}
+
+
+/* TABLA DE DATOS SOBRE VENTAS DEL DIA */
+
+/* Contenedor de la tabla */
+.table__container {
+    width: 100%;
+    max-width: 700px;
+    margin: auto;
+    overflow-x: auto;
+}
+
+/* Estilos de la tabla */
+.table__container table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Encabezados */
+.table__container thead tr td {
+    font-weight: bold;
+    padding: 12px;
+    text-align: center;
+    background: #2e7d32;       /* Verde oscuro */
+    color: white;
+    font-size: 16px;
+}
+
+/* Celdas */
+.table__container tbody tr td {
+    padding: 10px;
+    text-align: center;
+    font-size: 15px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+/* Alternar color de filas */
+table__container tbody tr:nth-child(even) {
+    background: #f5f5f5;
+}
+
+/* Estilo del primer td (Nombre de bomba) */
+.table__container tbody tr td:first-child {
+    font-weight: bold;
+    color: #333;
+}
+
+/* Hover */
+.table__container tbody tr:hover {
+    background: #e8f5e9;
+    transition: 0.3s;
+}
+
+/* Texto dentro de <p> */
+.table__container td p {
+    margin: 0;
+}
+
+
+
+/* APARTADO DE RESULTADOS */
+
+.results__section p{
+	font-size: 18px;
+	margin: 5px 0px;
+}
