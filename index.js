@@ -5,7 +5,7 @@ function sum_ingress() {
 	const terminales = Number(document.getElementById('terminales').value);
 	const gastos = Number(document.getElementById('gastos').value);
 
-return (depositos + billetes + monedas + terminales + gastos);
+	return (depositos + billetes + monedas + terminales + gastos).toFixed(2);
 }
 
 function sale_calculate(price){
