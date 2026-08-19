@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>{% block title %} {% endblock %}</title>
+		<link rel="stylesheet" href="{{ url_for('static', filename='css/slider_menu.css') }}">
+        {% block link %}
+        {% endblock %}
+	</head>
+	<body>
+
+		<section class="main__header">
+			<h3 class="main__header__title">CORTE DE BOMBAS</h3>
+			<div id="btn_menu_sidebar" class="btn__menu__sidebar"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg></div>
+		</section>
+
+		<section id="sidebar_menu" class="sidebar__menu__container">
+			<div id="btn_close_menu" class="btn__return__menu"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg></div>
+			<div class="sidebar__menu__options">
+				<a href="#">Inicio</a>
+				<a href="#">Historial</a>
+				<a href="#">Acerca de</a>
+			</div>
+			<section class="prices__settings__container">
+				<div class="price__content">
+					<div class="title__fuel"><p>MAGNA</p></div>
+					<div class="price"><p id="price_magna">23.99</p></div>
+				</div>
+				<div class="price__content">
+					<div class="title__fuel"><p>PREMIUM</p></div>
+					<div class="price"><p id="price_premium">28.33</p></div>
+				</div>
+			</section>
+		</section>
+
+        {% block body %}
+
+        {% endblock %}
+
+		<section class="footer__section">
+			<p>&copy; 2025 Oxifuel Corte. Todos los derechos reservados.</p>
+			<p id="dev-name">Kevin Elías Dev</p>
+		</section>
+		
+	</body>
+</html>

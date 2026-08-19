@@ -1,0 +1,57 @@
+.sidebar__menu__container {
+    height: 100vh;
+    width: 100vw; /* Oculto por defecto */
+    position: absolute;
+    top: 0;
+    left: -100vw;
+    background-color: #111;
+    overflow-x: hidden;
+    transition: 0.3s;
+    padding-top: 60px;
+	color: #C8E6C9;
+}
+
+.sidebar__menu__container .btn__return__menu {
+    position: absolute;
+    top: 30px;
+    right: 20px;
+}
+
+.sidebar__menu__container .btn__return__menu svg {
+	fill: #C8E6C9;
+    width: 30px;
+    height: 30px;
+}
+
+.sidebar__menu__container .sidebar__menu__options a {
+    font-size: 24px;
+    padding: 10px 20px;
+    text-decoration: none;
+	color: #C8E6C9;
+    display: block;
+}
+
+/* CONFIGURACION DE LOS PRECIOS GLOBALES */
+.prices__settings__container {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.prices__settings__container .price__content {
+    padding: 20px 10px;
+}
+
+.prices__settings__container .price__content .title__fuel {
+    font-size: 30px;
+    padding: 20px 10px;
+}
+
+.prices__settings__container .price__content .price {
+    font-size: 26px;
+    text-align: center;
+}

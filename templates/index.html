@@ -1,0 +1,135 @@
+{% extends 'layout.html' %}
+
+{% block title %}Corte Oxifuel{% endblock %}
+
+{% block link %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/index.css') }}">
+{% endblock %}
+
+{% block body %}
+<section class="machine__data__section section">
+	<h5 class="type__gas">MAGNA</h5>
+	<div class="machine__data__numbers">
+		<input placeholder="B1 Inicio" type="number" id="b1_magna_start">
+		<input placeholder="B1 Final" type="number" id="b1_magna_finish">
+	</div>
+	<div class="machine__data__numbers">
+		<input placeholder="B2 Inicio" type="number" id="b2_magna_start">
+		<input placeholder="B2 Final" type="number" id="b2_magna_finish">
+	</div>
+
+	<h5 class="type__gas">PREMIUM</h5>
+	<div class="machine__data__numbers">
+		<input placeholder="B1 Inicio" type="number" id="b1_premium_start">
+		<input placeholder="B1 Final" type="number" id="b1_premium_finish">
+	</div>
+	<div class="machine__data__numbers">
+		<input placeholder="B2 Inicio" type="number" id="b2_premium_start">
+		<input placeholder="B2 Final" type="number" id="b2_premium_finish">
+	</div>
+
+</section>
+
+
+<section class="ingresos__section section__bg__green section">
+	<div class="data">
+		<label>Depositos</label>
+		<input type="number" name="depositos" id="depositos">
+	</div>
+	<div class="data">
+		<label>Billetes</label>
+		<input type="number" name="billetes" id="billetes">
+	</div>
+	<div class="data">
+		<label>Monedas</label>
+		<input type="number" name="monedas" id="monedas">
+	</div>
+	<div class="data">
+		<label>Terminales</label>
+		<input type="number" name="terminales" id="terminales">
+	</div>
+	<div class="data">
+		<label>Gastos</label>
+		<input type="number" name="gastos" id="gastos">
+	</div>
+</section>
+
+
+<section class="interactive__section">
+	<div class="btn__calculate__total" id="btn_calculate_total">
+		<p>Generar corte</p>
+	</div>
+</section>
+
+
+<section class="sale__today__section section__bg__green section">
+	<div class="table__container">
+		<table border="0">
+			<thead>
+				<tr>
+					<td>MAGNA</td>
+					<td><p>Diferencia<br>Litros</p></td>
+					<td><p>Precio</p></td>
+					<td><p>Importe</p></td>
+				</tr>
+			</thead>
+			<tbody>
+				<tr>
+					<td><p>BOMBA 1</p></td>
+					<td><p id="b1_magna_dif">0.0</p></td>
+					<td class="price__content"><p id="b1_magna_price">23.99</p></td>
+					<td><p id="b1_magna_imp">0.0</p></td>
+				</tr>
+				<tr>
+					<td><p>BOMBA 2</p></td>
+					<td><p id="b2_magna_dif">0.0</p></td>
+					<td class="price__content"><p id="b2_magna_price">23.99</p></td>
+					<td><p id="b2_magna_imp">0.0</p></td>
+				</tr>
+				<tr>
+					<td><p>TOTAL</p></td>
+					<td><p id="total_magna_dif">0.0</p></td>
+					<td></td>
+					<td><p id="total_magna_sale">0.0</p></td>
+				</tr>
+				<tr class="premium__section">
+					<td><p>PREMIUM</p></td>
+					<td><p>Diferencia<br>Litros</p></td>
+					<td><p>Precio</p></td>
+					<td><p>Importe</p></td>
+				</tr>
+				<tr>
+					<td><p>BOMBA 1</p></td>
+					<td><p id="b1_premium_dif">0.0</p></td>
+					<td class="price__content"><p id="b1_premium_price">23.99</p></td>
+					<td><p id="b1_premium_imp">0.0</p></td>
+				</tr>
+				<tr>
+					<td><p>BOMBA 2</p></td>
+					<td><p id="b2_premium_dif">0.0</p></td>
+					<td class="price__content"><p id="b2_premium_price">23.99</p></td>
+					<td><p id="b2_premium_imp">0.0</p></td>
+				</tr>
+				<tr>
+					<td><p>TOTAL</p></td>
+					<td><p id="total_premium_dif">0.0</p></td>
+					<td></td>
+					<td><p id="total_premium_sale">0.0</p></td>
+				</tr>
+			</tbody>
+		</table>
+	</div>
+</section>
+
+<section class="results__section section">
+	<div class="total__container">
+		<p id="total_income">Total de ingreso: Sin calcular</p>
+	</div>
+	<div class="difference__container">
+		<p id="total_difference"></p>
+	</div>
+</section>
+
+<script src="{{ url_for('static', filename='js/index.js') }}" type="module"></script>
+
+{% endblock %}
